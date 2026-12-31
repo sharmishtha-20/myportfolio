@@ -28,6 +28,7 @@ export const contact = {
   links: [
     { label: "Instagram", url: "https://www.instagram.com/_sharmishthaaaaa?evlk=eTVzbjY1bnJrczM4&utm_source=qr" },
     { label: "LinkedIn", url: "https://www.linkedin.com/in/sharmishtha-singh20/" },
+    { label: "GitHub", url: "https://github.com/sharmishtha-20" },
   ],
 };
 
