@@ -146,7 +146,7 @@ function route() {
     <h2>${esc(p.title)}</h2>
     <div class="case-info">
       <p>${[p.role, p.tools, p.year].filter(Boolean).map(esc).join("<br>")}</p>
-      <div>${[p.text, ...(p.points || [])].map((t) => `<p>${esc(t)}</p>`).join("")}</div>
+      <div>${[p.text, ...(p.points || [])].map((t) => `<p>${esc(t)}</p>`).join("")}${p.live ? `<p><a class="case-live" href="${esc(p.live)}" target="_blank" rel="noopener">Visit site ↗</a></p>` : ""}</div>
     </div>
     ${(shots[i].length ? shots[i] : [placeholder(i)]).map((s, j) => `<img src="${esc(s)}" alt="${esc(p.title)}, image ${j + 1}"${j ? ' loading="lazy"' : ""}>`).join("")}
     <a class="case-next" href="${esc(projects[next].link) || `#work/${next + 1}`}">Next: ${esc(projects[next].title)}</a>`;

@@ -135,6 +135,8 @@ body:has(.case[open]) { overflow: hidden; }
 .case-info { display: grid; grid-template-columns: 1fr 2fr; gap: 24px; margin: 40px 0; font-size: 19px; line-height: 1.45; }
 .case-info p { max-width: 36em; }
 .case-info div p + p { margin-top: .9em; }
+.case-live { display: inline-block; margin-top: 10px; padding: 11px 22px; border-radius: 99px; background: var(--ink); color: var(--paper); text-decoration: none; }
+.case-live:hover { background: #3a2bea; color: #fff; }
 .case > img { width: 100%; margin-bottom: var(--edge); }
 .case-close { position: fixed; top: var(--edge); right: var(--edge); font-size: var(--big); letter-spacing: -.055em; line-height: 1; z-index: 1; color: #fff; mix-blend-mode: difference; }
 .case-next { display: inline-block; margin-top: 48px; font-size: var(--big); letter-spacing: -.04em; }

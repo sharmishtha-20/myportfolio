@@ -5,13 +5,13 @@
 // ─────────────────────────────────────────────────────────────
 
 export const site = {
-  name: "Sharmishtha singh",            // top-left of the page
+  name: "Sharmishtha Singh",            // top-left of the page
   initials: "SS",              // the big chrome letters (1–3 characters work best)
   signature: "Let's Align.",       // the glowing handwriting in the footer
   tagline: ["The world", "inside", "my heart"],
   year: "2027",
-  pageTitle: "sharmishtha | Designer",
-  description: "Portfolio of sharmishtha, designer.",
+  pageTitle: "Sharmishtha Singh | Creative Developer",
+  description: "Computer Science student and creative developer building web apps, dashboards and playful digital experiences.",
 };
 
 export const about = {
@@ -36,11 +36,13 @@ export const contact = {
 //   e.g.  folder: "nsr"  →  src/work/nsr/
 // Add as many as you like. They show when the project is opened, in name order
 // (1.png, 2.png, 3.png…). The pictures on the home page stay as they are.
+// Add  live: "https://…"  to show a "Visit site" button inside the page.
 // Add  link: "https://…"  to send people to another site instead of the page.
 export const projects = [
   {
     folder: "nsr",
     title: "NSR",
+    live: "https://www.nsr.co.in/",
     year: "2026",
     role: "Portfolio website developer",
     text: "A portfolio website for an AI filmmaker and visual artist, turning creative requirements into a structured digital experience.",
@@ -61,11 +63,13 @@ export const projects = [
   {
     folder: "sensibot",
     title: "Sensibot",
+    live: "https://sensibot-frontend.vercel.app/",
     year: "",
     role: "AI-powered full-stack application",
     tools: "React.js, Python, FastAPI, MongoDB, Tailwind CSS",
-    text: "A full-stack web application with four modules: Authentication, Chat, Dashboard and Admin, built in React.js with a reusable component-based architecture.",
+    text: "A mental wellness check-in app. A friendly chatbot asks 10 guided questions, then shows simple wellbeing indicators and supportive suggestions. It is not a diagnosis.",
     points: [
+      "Built as a full-stack web application with four modules: Authentication, Chat, Dashboard and Admin, using React.js with a reusable component-based architecture.",
       "Integrated React.js frontend components with FastAPI backend services and MongoDB to support API communication, data storage and application workflows.",
       "Implemented modular frontend functionality and backend integration, gaining hands-on experience in full-stack development, REST APIs and database management.",
     ],
