@@ -1,0 +1,25 @@
+/* Graph paper: --cell is the small square. Make it smaller for more lines. */
+.stage.pt {
+  --cell: 20px;
+  background:
+    linear-gradient(#d3d3da 1px, transparent 1px) 0 0 / calc(var(--cell) * 5) calc(var(--cell) * 5),
+    linear-gradient(90deg, #d3d3da 1px, transparent 1px) 0 0 / calc(var(--cell) * 5) calc(var(--cell) * 5),
+    linear-gradient(#e9e9ed 1px, transparent 1px) 0 0 / var(--cell) var(--cell),
+    linear-gradient(90deg, #e9e9ed 1px, transparent 1px) 0 0 / var(--cell) var(--cell);
+  user-select: none; -webkit-user-select: none;
+}
+.pt-layer { position: absolute; inset: 0; width: 100%; height: 100%; }
+.pt-front { pointer-events: none; }
+.pt-guide { fill: none; stroke: #8d8d96; stroke-width: 1.2; stroke-dasharray: 6 6; }
+.pt-shape, .pt-item, .pt-handle { touch-action: none; cursor: grab; }
+.pt-item { position: absolute; left: 0; top: 0; max-width: none; will-change: transform; -webkit-user-drag: none; }
+.pt-held { cursor: grabbing; }
+.pt-handle { pointer-events: all; }
+.pt-hit { fill: transparent; }
+.pt-dot { fill: #d8f53c; stroke: #1683d8; stroke-width: 1.5; }
+.pt-ring { fill: none; stroke: #d8f53c; stroke-width: 3; opacity: 0; transform: scale(.5); transition: opacity .15s, transform .2s; }
+.pt-handle:hover .pt-ring, .pt-held .pt-ring { opacity: 1; transform: none; }
+.pt-label, .pt-hint { font-family: ui-monospace, Menlo, Consolas, monospace; }
+.pt-label { font-size: 11px; fill: #66666e; paint-order: stroke; stroke: #f6f6f6; stroke-width: 4px; }
+.pt-hint { font-size: 17px; fill: #111114; paint-order: stroke; stroke: #f6f6f6; stroke-width: 5px; transition: opacity .4s; }
+.pt-used .pt-hint { opacity: 0; }

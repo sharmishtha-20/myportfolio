@@ -1,0 +1,20 @@
+.toolkit { padding: 0 var(--edge) 120px; }
+.tk-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 28px; }
+.tk-groups { display: flex; flex-wrap: wrap; gap: 8px 22px; }
+.tk-groups button { display: flex; align-items: center; gap: 8px; min-height: 40px; font-size: 17px; letter-spacing: -.01em; }
+.tk-groups i { width: 14px; height: 14px; border-radius: 50%; background: var(--bg); transition: transform .25s cubic-bezier(.2, 1.6, .4, 1); }
+.tk-groups button:hover i, .tk-groups [aria-pressed="true"] i { transform: scale(1.35); }
+.tk-groups [aria-pressed="true"] { text-decoration: underline; text-underline-offset: .25em; }
+
+/* The box the stickers fall into. */
+.tk-box { position: relative; height: clamp(440px, 68svh, 640px); margin: 24px 0 0; padding: 0; list-style: none; border-bottom: 1px solid #dcdce0; overflow: hidden; }
+.tk-item { position: absolute; left: 0; top: 0; display: grid; place-items: center; padding: .62em 1.05em; border-radius: 99px; background: var(--bg); color: var(--fg); font-size: clamp(18px, 2.3vw, 34px); font-weight: 500; line-height: 1.1; letter-spacing: -.04em; white-space: nowrap; user-select: none; -webkit-user-select: none; touch-action: none; cursor: grab; transition: opacity .3s; }
+.tk-item.block { border-radius: .5em; padding-block: .95em; }
+.tk-item.round { aspect-ratio: 1; padding: .8em; border-radius: 50%; }
+.tk-item.held { cursor: grabbing; z-index: 1; }
+.tk-item.dim { opacity: .16; }
+.tk-box:not(.live) .tk-item { visibility: hidden; }
+
+/* No physics for people who prefer less motion: a tidy wrapped list. */
+.tk-box.still { height: auto; display: flex; flex-wrap: wrap; align-items: center; gap: 12px; padding: 24px 0 40px; }
+.tk-box.still .tk-item { position: static; cursor: default; touch-action: auto; }
