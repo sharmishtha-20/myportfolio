@@ -1,37 +1,44 @@
-# My world
+# Sharmishtha Singh | Portfolio
 
-A portfolio with a floating 3D sky, a draggable portrait, a project grid, a scrolling gallery and a glowing signature.
+My personal portfolio: a playful, interactive site with a floating 3D sky, a portrait you can stretch and a pile of skills you can throw around.
 
-## Run it
+**Live site: [sharmishtha-singh.vercel.app](https://sharmishtha-singh.vercel.app)**
 
-You need [Node.js](https://nodejs.org) 22 or newer. Open this folder in Antigravity, then in its terminal:
+![Portfolio preview](public/images/share.jpg)
 
-    npm install
-    npm run dev
+## What's inside
 
-Open the address it prints. The page updates as you save.
+- **3D opening scene** with chrome initials and objects you can drag, built with three.js
+- **Stretchy portrait** on a graph, with corners you can pull
+- **Projects**, each with its own page, screenshots and live link
+- **Toolkit** of skills with real physics, using Matter.js
+- **Side quests**, a scrolling gallery of drawings, trips and coffee
 
-## Make it yours
+## Projects shown
 
-Everything you need to change is in **`src/config.js`**: name, initials, bio, email, links, projects, gallery and floating objects.
+| Project | What it is | Link |
+| --- | --- | --- |
+| NSR | Portfolio site for an AI filmmaker and visual artist | [Live](https://www.nsr.co.in/) |
+| HimalayaInsight | E-commerce dashboards in Tableau and Looker Studio | [Code](https://github.com/sharmishtha-20/HimalayaInsight) |
+| Sensibot | Mental wellness check-in app | [Live](https://sensibot-frontend.vercel.app/) · [Code](https://github.com/sharmishtha-20/sensibot) |
+| SCOPE | Code similarity and complexity analysis tool | [Code](https://github.com/sharmishtha-20/SCOPE) |
 
-| You want to | Do this |
-| --- | --- |
-| Add a photo | Put it in `public/images/`, then write `"/images/photo.jpg"` in the config |
-| Float a cut-out picture | Use a transparent PNG: `{ image: "/images/cat.png", size: 2.4, says: "meow" }` |
-| Float a 3D model | Put a `.glb` in `public/models/`: `{ model: "/models/shoe.glb", size: 2 }` (not Draco-compressed) |
-| Send a project to another site | Add `link: "https://…"` to that project |
-| Change fonts, spacing or page colours | `src/style.css`, starting at the top |
-| Change object colours | the `mat` list at the top of `src/shapes.js` |
-| Change the sky colour | the two `vec3(…)` colours in `makeSky` in `src/scene.js` |
+## Built with
 
-The chrome initials support Latin letters and numbers. 12–18 floating objects look best.
+JavaScript, three.js, Matter.js, Vite and plain CSS. Hosted on Vercel.
 
-## Put it online
+## Run it locally
 
-`npm run build` makes a `dist` folder that any static host can serve (Vercel, Netlify, Cloudflare Pages).
+You need [Node.js](https://nodejs.org) 22 or newer.
+
+```bash
+npm install
+npm run dev
+```
+
+All the text, links and photos are set in `src/config.js`. Project screenshots go in `src/work/<project>/`.
 
 ## Credits
 
-Inspired by the layout of zzmax.icu. All code, 3D objects and placeholder art here are original; no files from that site are used.
+Built with help from Claude. Layout inspired by zzmax.icu; the code and 3D objects here are original.
 Fonts: Host Grotesk and Yellowtail (Fontsource), Helvetiker (licence in `src/fonts`).
